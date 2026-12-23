@@ -1,15 +1,6 @@
-// console.log("executed!");
+import dotenv from "dotenv";
+dotenv.config();
 
-// import moment from "moment";
+console.log("PORT:", process.env.PORT);
 
-// const currentTime: string = moment().format("YYYY-MM-DD");
-// console.log(`Current Date: ${currentTime}`);
-
-// const person: string = "MIKE";
-// const count: number = 100;
-
-// Architectural pattern: MVC, DI, MVP
-
-// MVP => Model, View, Presenter
-
-// Design pattern: Middlware, Decorator
+console.log("MONGO_URL:", process.env.MONGO_URL);
