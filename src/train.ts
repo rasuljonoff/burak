@@ -5,7 +5,7 @@ console.log("THIS IS TRAIN AREA");
 - Naming Standarts:
    function, method, variable, property, parameter, argument, constant: camelCase
    class => PascalCase
-   folder => KEBAB-CASE
+   file-folder => KEBAB-CASE
    css => snake_case
 - Error Handling Standarts:
 */
