@@ -27,7 +27,7 @@ const memberSchema = new Schema(
       required: true,
     },
 
-    memberPasword: {
+    memberPassword: {
       type: String,
       required: true,
     },
