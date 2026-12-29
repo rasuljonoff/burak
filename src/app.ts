@@ -5,7 +5,7 @@ import routerAdmin from "./router-admin";
 import morgan from "morgan";
 import { MORGAN_FORMAT } from "./libs/config";
 
-/** 1- ENTERANCE **/
+/** 1-ENTRANCE **/
 const app = express();
 console.log("__dirname: ", __dirname);
 app.use(express.static(path.join(__dirname, "public")));
@@ -21,6 +21,6 @@ app.set("view engine", "ejs");
 
 /** 4- ROUTERS **/
 app.use("/admin", routerAdmin); // BSSR: EJS Server Side Rendering for admins
-app.use("/", router); //Midleware Design Pattern SPA: REACT for users
+app.use("/", router); //Middleware Design Pattern SPA: REACT for users
 
 export default app;
