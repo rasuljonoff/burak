@@ -29,6 +29,7 @@ const memberSchema = new Schema(
 
     memberPassword: {
       type: String,
+      select: false,
       required: true,
     },
 
