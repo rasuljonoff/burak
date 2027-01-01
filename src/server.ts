@@ -7,10 +7,11 @@ import app from "./app";
 mongoose
   .connect(process.env.MONGO_URL as string, {})
   .then((data) => {
-    console.log(`MongoDB connected succesfully with server:`);
+    console.log(`MongoDB connected successfully with server:`);
     const PORT = process.env.PORT ?? 3003;
     app.listen(PORT, () => {
-      console.log(`Server is running on http://localhost:${PORT}`);
+      console.info(`Server is running on http://localhost:${PORT}`);
+      console.info(`Admin project on http://localhost:${PORT}/admin \n`);
     });
   })
   .catch((err) => console.log("ERROR on mongoDB connection: ", err));
