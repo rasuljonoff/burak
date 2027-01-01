@@ -19,22 +19,12 @@ Rest API
 - PUT /users/:id => update user by id
 - DELETE /users/:id => delete user by id
 
+
+/* 
+Traditional FD => BSSR => EJS  (for Adminka.)
+Modern FD. => SPA => REACT Library. (for Users)
+
+
 GraphQL API
 - POST /graphql => query or mutation
 */
-
-// TASK P:
-
-// Parametr sifatida yagona object qabul qiladigan function yozing.
-// Qabul qilingan objectni nested array sifatida convert qilib qaytarsin
-
-// MASALAN: objectToArray( {a: 10, b: 20}) return [['a', 10], ['b', 20]]
-
-function objectToArray(obj: { [key: string]: any }): any[][] {
-  const result: any[][] = [];
-  for (const key in obj) {
-    result.push([key, obj[key]]);
-  }
-  return result;
-}
-console.log(objectToArray({ a: 10, b: 20 }));

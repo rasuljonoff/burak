@@ -2,10 +2,10 @@ import express, { Request, Response } from "express";
 const router = express.Router();
 import memberController from "./controllers/member.controller";
 
-// router.get("/", memberController.goHome);
+/** Member Routes */
 
-// router.get("/login", memberController.getLogin);
+router.post("/login", memberController.login);
 
-// router.get("/signup", memberController.getSignup);
+router.post("/signup", memberController.signup);
 
 export default router;
